@@ -1,0 +1,2 @@
+AssumptionID,Category,Parameter,Value,Unit,Reason,Confidence,Confirms,Status
+ASM-EX-001,EXAMPLE,Replace with real rows copied from project registers (e.g. docs/elgon-monument/assumptions-register.csv),PLACEHOLDER,-,template only,Low,see skill design-log,Open

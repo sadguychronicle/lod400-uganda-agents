@@ -1,0 +1,35 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# CAD working files (keep repos light; share via releases/issues if needed)
+*.3dm
+*.3dmbak
+*.gh
+*.ghx
+*.ifc
+*.nc1
+*.dstv
+*.dwg
+*.dxf
+*.step
+*.stp
+
+# Local agent/session state
+*_state.json
+*.local.*
+.env
+.env.*
+!.env.example
+
+# GLM/agent raw exports are research evidence, not defaults:
+# (curated summaries belong in docs/)

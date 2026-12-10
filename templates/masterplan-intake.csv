@@ -1,0 +1,2 @@
+IntakeID,SourceFile,SourcePath,Pages,ReliabilityClass,Typology,UnitMix_Stated,StatedAreas,StructuralHints,FinishHints,ExtractionMethod,UnverifiedItems,Gaps_NotShown,BriefAcceptedBy,Status
+INTAKE-000,EXAMPLE — replace with real file,D:\drone\MASTERPLANS\example.pdf,,brochure-LOD100,villa,2-5BHK,UNVERIFIED-OCR,,,pdf-text,,,,DRAFT

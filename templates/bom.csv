@@ -1,0 +1,2 @@
+PartID,Description,Material,Grade,Section_mm,Qty,Unit_Area_m2,Unit_Weight_kg,Total_Weight_kg,Weight_Basis,JointType,AssemblyPos,Tolerance_mm,Finish,DrawingRef,AssumptionID,Status
+EXAMPLE-PNL-001,Example facade panel — REPLACE,Steel,S355,6mm plate,1,2.40,113.0,113.0,area x thickness x 7850 kg/m3,bolted M12 grid,ASM-A03-PNL,PLACEHOLDER,galvanised,DWG-EXAMPLE-01,ASM-FAB-001,DRAFT-not-fabrication

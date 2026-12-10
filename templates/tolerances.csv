@@ -1,0 +1,6 @@
+ToleranceID,Parameter,Value_mm,Unit,Source,Confidence,Confirms,Status
+TOL-FAB-01,General plate cutting,PLACEHOLDER,mm,requires fabricator sign-off,Low,fabricator,Open
+TOL-FAB-02,Hole position,PLACEHOLDER,mm,requires fabricator sign-off,Low,fabricator,Open
+TOL-ASM-01,Panel-to-panel assembly gap,PLACEHOLDER,mm,requires engineer sign-off,Low,structural engineer,Open
+TOL-SIT-01,Foundation interface,PLACEHOLDER,mm,requires engineer sign-off,Low,structural engineer,Open
+TOL-DEV-01,Developed vs 3D surface area delta,PLACEHOLDER,%,set at G4 after unroll tool proven,Low,detailer,Open

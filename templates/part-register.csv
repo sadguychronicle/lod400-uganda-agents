@@ -1,0 +1,2 @@
+PartID,ParentAssembly,AssemblyPos,Description,Material,Grade,Section_mm,Thickness_mm,PlanDim_mm_x_mm,DevelopedDim_mm_x_mm,DevelopedArea_m2,SurfaceArea3D_m2,AreaDelta_pct,JointType,FastenerOrWeldSpec,Tolerance_mm,AssemblyGap_mm,Finish,Weight_kg,WeightBasis,SourceGeometry,SourceID,DrawingRef,LOD,Status,Confirms
+EXAMPLE-BEAM-001,ASM-MAIN,POS-01,Example primary beam — REPLACE,Steel,S355,HEA300,,,,,,,welded,,,PLACEHOLDER,,hot-dip galv,,density 7850 kg/m3 x developed vol,Rhino brep guid here,3dm-object-id,DWG-EX-02,350,DRAFT,engineer sign-off required

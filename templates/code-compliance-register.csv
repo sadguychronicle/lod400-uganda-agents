@@ -1,0 +1,3 @@
+RegisterID,CodeOrStandard,EditionYear,Clause,RequirementSummary,AppliesToElementOrDiscipline,DesignResponse,Evidence,Checker,Status,SourceVerifiedAt
+CODE-EX-001,EXAMPLE National Building Code 2019 (S.I. 51/2019) ~verify official text at G0~,2019,VERIFY,EXAMPLE fire Part headings (precautions against fire / means of escape / means of warning) — replace with gazetted clause text,D07/D01,,,,,Open,GLM+MiMo-research-2026-12-10
+CODE-EX-002,Building Control Regulations 2020 (S.I. 3/2020),2020,"Reg. 22(2)",Complex/public structures: geotech + hydrological reports; NEMA certificate; OSH acknowledgement; traffic impact assessment; energy efficiency certificate,D15/D02/D03,,,,,Open,MiMo-gazette-extraction

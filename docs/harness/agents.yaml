@@ -1,0 +1,51 @@
+# LOD400 workfloor routing — machine-readable. Edit model names per plan/availability; log every change.
+workfloor: lod400-agentic
+version: 1
+updated: 2026-12-10
+
+orchestrator:
+  host: opencode-local
+  duties: [gates, routing, integration, design_log, state, memory]
+
+roles:
+  researcher:
+    primary: opencli:gemini/deep-research
+    fallback: opencli:chatgpt/deep-research-result
+    rules: [cite_primary_sources, no_invented_values]
+  reviewer_cross_model:
+    primary: opencli:chatgpt/ask
+    fallback: opencli:claude/ask
+    rules: [fresh_context, read_only_review, author_never_reviews_own]
+  modeler:
+    primary: mcp4rhino        # http://127.0.0.1:4010/mcp — rediscover live each session
+    fallback: rhinoai-mcp     # McNeel RhinoAI (Rhino 9 bundled / connector.mcpb)
+    rules: [live_units_check, plugin_inventory_first, bake_only_from_OUT]
+  detailer:
+    primary: tekla-live-link  # version-matched; SetDotNetRuntime NETFramework on Rhino 8/9
+    fallback: tekla-open-api
+    rules: [example_gh_first, modify_components_are_permanent, readback_every_hop]
+  checker:
+    primary: idea-statica-iom
+    fallback: karamba3d
+    rules: [findings_not_certification, engineer_signs]
+  verifier:
+    primary: scripts/validate_lod400.py
+    fallback: manual_gate_checklist
+    rules: [cannot_run_equals_fail, evidence_on_disk]
+
+dispatch:
+  max_per_unit: 3
+  escalate: [effort_then_model]
+  on_spec_failure: retry_same_tier_with_fixed_dispatch
+  on_env_failure: [fix_environment, retry_same_tier]
+  unverifiable_failure_mode: ship_verifiable_subset_and_name_missing_test
+
+gates: [G0_intake, G1_masssing_LOD200, G2_LOD300, G3_LOD350_coordination,
+        G4_rationalisation, G5_LOD400_fabrication, G6_documentation, G7_handover]
+human_approvals: [G0_brief, G1_concept, G4_fabrication_route, G5_engineer_fabricator_signoff, G6_issue, G7_release]
+
+opencli:
+  required: [daemon_running, extension_profile4_connected, doctor_green]
+  discover: "opencli list -f json"
+  health: "opencli doctor -v"
+  note: "daemon observed on 127.0.0.1:19825 (v1.8.6) 2026-12-10; extension must be connected in Chrome Profile 4"

@@ -1,0 +1,17 @@
+DisciplineID,Discipline,Applicable,OwnerLicensedProfessional,Firm,Deliverables_G5,InterfacesToClose,EvidenceForGate,Status
+D01,Architecture,Yes,NAME-REGISTERED-ARCHITECT,,,,,,Open
+D02,Structural engineering,Yes,NAME-REGISTERED-ENGINEER,,,,,,Open
+D03,Geotechnical/civil/foundations,Yes,,,,,,Open
+D04,MEP mechanical/HVAC,TBD-at-G0,,,,,,Open
+D05,Electrical and ICT,TBD-at-G0,,,,,,Open
+D06,Plumbing/public health,TBD-at-G0,,,,,,Open
+D07,Fire safety engineering,Yes,,,,,,Open
+D08,Accessibility/universal design,Yes,,,,,,Open
+D09,Landscape/external works,TBD-at-G0,,,,,,Open
+D10,Interiors/FF&E,TBD-at-G0,,,,,,Open
+D11,Fabrication/DfMA,Yes,,,,,,Open
+D12,Quantity surveying/cost,Yes,,,,,,Open
+D13,Construction planning/management,Yes,,,,,,Open
+D14,Environmental/sustainability,TBD-at-G0,,,,,,Open
+D15,Legal/permits/compliance,Yes,,,,,,Open
+D16,FM/asset management (ISO19650-3),Yes,,,,,,Open
