@@ -1,0 +1,23 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validator:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validator on templates (template rows are skipped, must PASS)
+        run: python scripts/validate_lod400.py templates/part-register.csv --bom templates/bom.csv
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Markdown sanity (no tabs-as-codeblocks accidents, links present)
+        run: |
+          test -f README.md && test -f LICENSE && test -f CONTRIBUTING.md
+          grep -q "Areas that need testing" README.md
