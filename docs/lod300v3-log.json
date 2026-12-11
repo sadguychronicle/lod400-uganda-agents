@@ -1,0 +1,50 @@
+{
+ "objects_after": 79, 
+ "steps": [
+  {
+   "ok": true, 
+   "msg": "", 
+   "step": "backup pre-v3"
+  }, 
+  {
+   "ok": true, 
+   "msg": "objects=41", 
+   "step": "read LOD300 file"
+  }, 
+  {
+   "ok": true, 
+   "msg": "", 
+   "step": "base plates x5"
+  }, 
+  {
+   "ok": true, 
+   "msg": "tanker r12m, car r6m, boda west lane", 
+   "step": "swept paths"
+  }, 
+  {
+   "ok": true, 
+   "msg": "20 seams, ~72 panels (12x6)", 
+   "step": "canopy panel seams"
+  }, 
+  {
+   "ok": true, 
+   "msg": "", 
+   "step": "lounge stack"
+  }, 
+  {
+   "ok": true, 
+   "msg": "", 
+   "step": "drainage placeholder"
+  }, 
+  {
+   "ok": true, 
+   "msg": "access ticks at brief positions; 200m rule survey UNVERIFIED", 
+   "step": "setback line+ticks"
+  }, 
+  {
+   "ok": true, 
+   "msg": "objects now 79", 
+   "step": "write back LOD300 file"
+  }
+ ]
+}

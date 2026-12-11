@@ -1,0 +1,29 @@
+{
+ "total": 79, 
+ "by_layer": {
+  "Default": 34, 
+  "LOD300_ROADS": 2, 
+  "LOD300_BUILDING": 3, 
+  "LOD300_DRIVE": 13, 
+  "LOD300_SITE": 1, 
+  "LOD300_CANOPY": 21, 
+  "LOD300_STRUCTURE": 5
+ }, 
+ "sample_names": [
+  "", 
+  "", 
+  "", 
+  "", 
+  "", 
+  "", 
+  "", 
+  "", 
+  "", 
+  "", 
+  "", 
+  ""
+ ], 
+ "has_swept": 2, 
+ "has_baseplate": true, 
+ "has_seams": 20
+}
