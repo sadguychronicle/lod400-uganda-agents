@@ -1,0 +1,11 @@
+AmenityID,Name,Level,Area_m2_Target,Frontage_m,ServicingNeeds,AdjacencyRules,DisciplineOwner,Status
+AM-01,Tyre alignment and auto workshop,Ground,,,"vehicle bay access, fume extraction, oil/fuel store, alignment pit/ramp",not under bedrooms without transfer+acoustic zone,D04/D07,EXAMPLE-adapt-at-G0
+AM-02,Barber shop,Ground,,,plumbing falls to riser,near salon/cafe active frontage,D06,EXAMPLE-adapt-at-G0
+AM-03,Cafe/bakery,Ground,,,grease/ventilation,plaza seating,D04,EXAMPLE-adapt-at-G0
+AM-04,Pharmacy/clinic,Ground,,,clinical waste route,step-free access,D06/D08,EXAMPLE-adapt-at-G0
+AM-05,Gym/fitness,L1 podium,,,structural load + vibration isolation,not under bedrooms directly,D02/D04,EXAMPLE-adapt-at-G0
+AM-06,Co-working,L1 podium,,,,,,,,EXAMPLE-adapt-at-G0
+AM-07,Childcare/nursery,L1 podium,,,outdoor play,safe egress + sunlight,D07/D08,EXAMPLE-adapt-at-G0
+AM-08,Prayer/multipurpose hall,L1 podium,,,,,,,,EXAMPLE-adapt-at-G0
+AM-09,Parking + EV + boda,Courtesy basement/ground rear,,,ventilation/CO,flood level check D03,D04,EXAMPLE-adapt-at-G0
+AM-10,Sky garden + solar roof,Roof,,,waterproofing + maintenance access,wind uplift D02,D02/D14,EXAMPLE-adapt-at-G0

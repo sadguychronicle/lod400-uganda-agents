@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1026"/><stop offset="1" stop-color="#1b2a4a"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7dd3fc"/><stop offset="0.5" stop-color="#bae6fd"/><stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" fill="url(#sky)"/>
+  <text x="60" y="70" fill="#ffffff" font-size="34" font-weight="700">Futuristic Mixed-Use Hub — Programme Stack</text>
+  <text x="60" y="104" fill="#94a3b8" font-size="17">Schematic diagram (not a render) · fluid parametric form · stacked amenities · residences above podium</text>
+
+  <!-- fluid tower silhouette -->
+  <path d="M330,640 C300,500 340,420 380,350 C420,280 470,250 560,240 C660,230 740,260 790,330 C850,410 860,520 830,640 Z" fill="url(#glass)" opacity="0.92"/>
+  <path d="M330,640 C300,500 340,420 380,350 C420,280 470,250 560,240 C660,230 740,260 790,330 C850,410 860,520 830,640" fill="none" stroke="#e0f2fe" stroke-width="3"/>
+  <!-- floor bands -->
+  <path d="M345,560 C480,535 700,535 845,560 L840,585 C690,562 490,562 350,585 Z" fill="#0ea5e9" opacity="0.75"/>
+  <path d="M365,470 C500,448 690,448 825,470 L820,492 C685,472 505,472 372,492 Z" fill="#0ea5e9" opacity="0.75"/>
+  <path d="M395,385 C520,365 680,365 800,385 L795,405 C675,387 525,387 402,405 Z" fill="#0ea5e9" opacity="0.75"/>
+  <!-- podium -->
+  <path d="M240,640 C260,600 300,585 420,580 L760,580 C880,585 920,600 940,640 Z" fill="url(#band)"/>
+  <text x="478" y="622" fill="#111827" font-size="19" font-weight="700">Podium: amenities + services</text>
+
+  <!-- labels right -->
+  <g font-size="19" fill="#e2e8f0">
+    <text x="900" y="275">Roof — sky garden · solar PV · rainwater · art</text>
+    <text x="900" y="395">L2–L5 — residences (studio → family)</text>
+    <text x="900" y="480">L1 — gym · co-working · childcare · food court</text>
+    <text x="900" y="575">Ground — tyre alignment · barber · salon · café · clinic · retail</text>
+    <text x="900" y="650">Basement — parking · EV · boda · plant · waste</text>
+  </g>
+  <g stroke="#f59e0b" stroke-width="2">
+    <line x1="880" y1="268" x2="820" y2="265"/><line x1="880" y1="388" x2="815" y2="392"/>
+    <line x1="880" y1="473" x2="830" y2="478"/><line x1="880" y1="568" x2="845" y2="572"/>
+    <line x1="880" y1="643" x2="845" y2="632"/>
+  </g>
+  <text x="60" y="720" fill="#94a3b8" font-size="15">Every curve rationalised to fabricable panels · structure co-authors form · NBC 2019 fire/servicing rules at G3 · see docs/foundation/design-excellence-mixeduse.md</text>
+</svg>

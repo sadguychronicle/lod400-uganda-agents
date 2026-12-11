@@ -23,6 +23,23 @@ Regulations S.I. 3/2020, NBRB permit regime, ARB/ERB/SRB registration.
   Getting jurisdiction wrong is exactly the failure mode agents must be gated against.
 - Brochure/masterplan PDFs are LOD 100 intake only — never fabrication input.
 
+## Design ambition — futuristic, mixed-use, multi-storey
+Generic ground-floor boxes are not the standard here. The workfloor targets
+**Zaha-Hadid-level parametric fluidity resolved through engineering**: master
+surfaces driven by site flows, rationalised to fabricable panels, with structure
+co-authoring the form from G1 — never decoration after the fact, never a render
+that cannot be built.
+
+![Programme stack schematic](assets/programme-stack.svg)
+
+Programmes stack real life: basement parking/EV/plant · ground-floor tyre
+alignment & auto workshop, barber, salon, café, clinic, retail · L1 gym,
+co-working, childcare, food court · residences above · roof gardens, solar,
+rainwater and integrated art. Servicing, fire compartmentation and acoustics
+are designed in from the first massing — see
+`docs/foundation/design-excellence-mixeduse.md` and
+`templates/amenity-mix.csv` / `programme-stack.csv`.
+
 ## Quick start
 ```bash
 git clone https://github.com/sadguychronicle/lod400-uganda-agents.git
@@ -67,6 +84,7 @@ This is a preparation/testing-stage project. **Please help test / verify:**
 5. **IDEA StatiCa IOM/Checkbot** — connection/member checks as *findings for engineer sign-off*, never certification.
 6. **Validator edge cases** — add failing/passing fixtures (duplicate PartIDs, placeholder leaks, BOM arithmetic, area deltas).
 7. **Cross-model review** — adversarial reviews of gate criteria (whoever didn't write it reviews it).
+8. **Futuristic form rationalisation** — fluid-surface → panel repetition %, curvature vs fabricator limits, structural plausibility with engineer sign-off at G3; mixed-use fire/servicing separation (workshop/café/gym vs residences) per NBC 2019.
 
 See a gap? Open an issue with the `testing` template, or a PR with evidence (read-back numbers, screenshots, validator output).
 

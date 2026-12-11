@@ -1,0 +1,6 @@
+LevelID,LevelName,Elevation_m,Uses,AmenityIDs,GFA_m2,StructureSystem,Cores,EgressNotes,Status
+STACK-EX-00,Basement,,parking,plant,storage,waste,AM-09,,,EXAMPLE
+STACK-EX-01,Ground,,,tyre alignment,barber,salon,cafe,clinic,retail,AM-01..AM-04,,,EXAMPLE
+STACK-EX-02,L1 Podium,,,gym,co-working,childcare,food court,prayer hall,AM-05..AM-08,,,EXAMPLE
+STACK-EX-03,L2-L5,,,residences (studio/1-4bed mix per slider),,,,EXAMPLE
+STACK-EX-04,Roof,,,sky garden,solar PV,rainwater,art,AM-10,,,EXAMPLE
