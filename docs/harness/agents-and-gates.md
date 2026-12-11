@@ -7,7 +7,8 @@
 | **Orchestrator** (this session) | OpenCode main agent | Gates, routing, integration, design-log/state/memory, final report | Trusting a worker's "done" |
 | **Researcher** | Claude or Gemini via OpenCLI (`prompts/`) | Primary-source research w/ citations (LOD/LOIN, codes, vendor APIs) | Inventing values; uncited claims |
 | **Reviewer (cross-model)** | The model that did *not* produce the work (ChatGPT reviews Claude's spec, Claude reviews ChatGPT's plan, …) | Adversarial pass: missing LOIN columns, wrong units, unproven plugins | Editing the work under review |
-| **Modeler** | OpenCode + Rhino/GH MCP (MCP4Rhino or RhinoAI — whichever is live) | `.3dm` + `.gh`, sliders, bake w/ user text | Baking to wrong doc/layer; placeholder LOD 400 |
+| **Modeler** | OpenCode + Rhino/GH MCP (MCP4Rhino on Rhino 8 preferred for Tekla lane; RhinoAI/Rhino 9 alternative — live-verify) | `.3dm` + `.gh`, sliders, bake w/ user text | Baking to wrong doc/layer; placeholder LOD 400 |
+| **Architectural modeler (ArchiCAD lane)** | ArchiCAD 27 + Tapir (JSON/MCP inspection) / GH–Archicad Live Connection where version-matched | Architectural BIM, zones/stories QA, IFC export sets | Promising Live Connection on Start Edition; fabricating from zones |
 | **Detailer** | OpenCode + Tekla live link / Open API | Fabrication model, connections, drawings, numbering, DSTV | Modify-components without Tekla undo awareness |
 | **Checker** | IDEA StatiCa (IOM/Checkbot) + Karamba where apt | Connection/member/RCS adequacy — engineer still signs | Presenting checks as certification |
 | **Verifier** | `scripts/validate_lod400.py` + Rhino read-back + screenshot | Mechanical gates (below) | AI-judged passes |

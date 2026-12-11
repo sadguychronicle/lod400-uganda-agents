@@ -50,7 +50,8 @@ OpenCLI/browser as researcher & cross-model reviewer (author never passes own wo
 Skills in `.opencode/skills/` (MCP/Agent-Skills spec format).
 
 ## Repository map
-- `docs/foundation/` — ISO stack (19650-1…6, 7817, EN 17412, IFC, 23386/23387…), agent/AI governance (IEC 42001/23894, MCP 2026-07-28), disciplines & Uganda codes, detail-checking protocol
+- `docs/foundation/` — ISO stack (19650-1…6, 7817, EN 17412, IFC, 23386/23387…), agent/AI governance (IEC 42001/23894, MCP 2026-07-28), disciplines & Uganda codes, detail-checking protocol, **BIM element mapping (ArchiCAD ↔ IFC ↔ GH–Tekla components ↔ LOD 400 data)**
+- `docs/mcp4rhino-tekla-inventory.md` — live-dumped one-by-one inventory of all 196 Grasshopper–Tekla components (144 live with ports) from MCP4Rhino on Rhino 8
 - `docs/harness/` — agent roles, model routing, gates, self-prompting protocol
 - `templates/` — BOM, part register, tolerances, LOIN table, discipline/code registers, gate checklist
 - `scripts/validate_lod400.py` — deterministic LOD 400 gate validator
