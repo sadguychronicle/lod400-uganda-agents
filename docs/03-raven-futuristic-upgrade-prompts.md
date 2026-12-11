@@ -1,0 +1,20 @@
+# Raven (Rhino 8 panel) — Futuristic Upgrade Prompts v2
+Paste ONE at a time into Raven in Rhino 8 (mm). Accept/reject each diff. Every object: name + user text `PartID | IfcClass | Material | LOD | Zone`. Stop on first failed check. Baseline = existing Stabex_Hub_LOD100_100x100.3dm (106 obj) — upgrade in place on NEW layers only (13_DRIVE_UPGRADE, 14_CANOPY_WAVE2, 15_STACK_UPGRADE); never overwrite layers 01–12 in v2 pass.
+
+## RU1 — DRIVE & ACCESS (the missing drive)
+"In this Rhino 8 doc (mm, Stabex Hub 100x100 at origin, existing layers 01_SITE..12_STRUCTURE_TEKLAPREP untouched), create layer 13_DRIVE_UPGRADE (amber). Design vehicle access LASTING as geometry, not arrows in a render: (a) two south entries with kerb gaps at x10-20m and x52-62m, SE corner (x>85m,y<15m) access-free landscape only; (b) one-way loop: ENTRY1 (15,0) → south lane y=12m eastbound → curve r=12m at (76,12) → north lane x=76m → west along y=60m → southbound exit lane x=57m → EXIT2 (57,0); lane width 6m car / 7.5m tanker sections as offset curves + centreline splines; (c) tanker route SEPARATE: from east edge (100,30) → rear service yard (88,92) → UST fill point, clear of customer pumps by ≥10m; (d) tyre/service drive-through apron x6-22m,y60-68m connected to loop at (22,60); (e) pedestrian crossings: raised strips at shop door (x48-68,y70) and cafe terrace, kerbs 400mm except driveway crossings. Tag every curve UPG-DRV-001.. as `PartID | IfcRoad/IfcKerb | asphalt400mm-kerb | CONCEPT | ACCESS`. Check: loop is closed, entry/exit never cross, tanker route never crosses customer lanes, report total lane length + min turning radius per corner."
+
+## RU2 — WAVE CANOPY v2 (Zaha language, buildable)
+"On layer 14_CANOPY_WAVE2 (red #CF1520), replace nothing — add v2 canopy: ruled-surface wave loft anchored to existing 6 islands (x14-72,y16-56 zone), height 5.5m at edges rising 7.5m centre (truck clearance check ≥5.5m everywhere over lanes), splayed CHS columns at island ends only (8 no.), fascia band 600mm red. Rationalise NOW: output panel grid 3x3m target, count unique panel types, max panel diagonal, and list panels exceeding 3.5m diagonal as FAIL. Tag UPG-CAN-001.. IfcRoof steel. Report: surface area, panel type count, repetition %, min clearance over truck lane."
+
+## RU3 — BUILDING STACK UPGRADE (multi-storey, amenities)
+"On layer 15_STACK_UPGRADE (navy #1E246F), add a 2-storey stack option NORTH of existing building (y88-98m): ground = tyre alignment workshop (18x12m, 4m clear, roller door south to apron) + barber (6x5m) + salon (6x5m) with shopfront glazing to forecourt; L1 = gym (14x10m) + co-working (12x8m) over workshop with 3.6m floor-to-floor, set back 2m (terrace); wave roof surface continuous with canopy language at 8.2m. Cores: 1 escape stair + lift shaft at east end (both levels). Tag UPG-STK-001.. IfcBuildingElementProxy/IfcSlab/IfcStair. Check: workshop fume vent path to roof drawn as dashed curve NOT through gym/residential; stair reaches both levels; report GFA per level."
+
+## RU4 — SITE SYSTEMS
+"On 13_DRIVE_UPGRADE: oil-water separator + interceptor drainage line along south lane y=14m to separator chamber at (74,14) tagged UPG-DRN-001 IfcPipeSegment placeholder-to-engineer; 3-bin waste station at rear yard (84,94); genset/solar canopy over staff parking west (x4-14,y30-44) angled 10deg south; pylon sign at SE corner SETBACK x=88,y=8 (visibility only, no access). Check green area still ≥1000m2 (10% of 10000) after all additions; report coverage% and green%."
+
+## RU5 — VERIFY (no new geometry)
+"Capture Top and Perspective views to PNG in this folder. Measure: site 100x100, canopy bbox+clearance, loop lane lengths, entry positions vs 200m junction rule note (survey still required — flag UNVERIFIED-SURVEY), object counts per layer 13/14/15. Print gate table G1: coverage≤60%? green≥10%? loop closed? tanker separated? panel FAILs=0? Stop at first FAIL and list it."
+
+## Self-check after Raven (MCP4Rhino, orchestrator)
+Re-measure bboxes per layer, recount objects, confirm layers 01-12 untouched (object counts unchanged), coverage/green recomputed. Raven output is CONCEPT until MCP4Rhino read-back passes RU5.
