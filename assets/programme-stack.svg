@@ -38,5 +38,11 @@
     <line x1="880" y1="473" x2="830" y2="478"/><line x1="880" y1="568" x2="845" y2="572"/>
     <line x1="880" y1="643" x2="845" y2="632"/>
   </g>
-  <text x="60" y="720" fill="#94a3b8" font-size="15">Every curve rationalised to fabricable panels · structure co-authors form · NBC 2019 fire/servicing rules at G3 · see docs/foundation/design-excellence-mixeduse.md</text>
+  <!-- driveway / vehicle access layer -->
+  <path d="M120,700 C300,665 520,655 760,665 C920,672 1040,685 1140,700 L1140,735 C900,712 420,712 120,735 Z" fill="#334155"/>
+  <path d="M180,702 C420,678 760,680 1080,704" fill="none" stroke="#fbbf24" stroke-width="5" stroke-dasharray="18 12"/>
+  <polygon points="1080,704 1052,694 1056,714" fill="#fbbf24"/>
+  <text x="120" y="695" fill="#fbbf24" font-size="16" font-weight="700">ENTRY →</text>
+  <text x="980" y="695" fill="#fbbf24" font-size="16" font-weight="700">→ EXIT · tanker route rear</text>
+  <text x="60" y="720" fill="#94a3b8" font-size="15">Drive first: separate entry/exit · one-way loop · swept paths (car/boda/truck/tanker) · pilot: Stabex Hub 100×100 (docs/pilot-stabex-hub.md)</text>
 </svg>

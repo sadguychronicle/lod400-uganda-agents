@@ -38,7 +38,15 @@ Rules:
 - Fabrication (D11): panelisation limits (max sheet, transport module, lifting) are sliders in the same GH definition — the form learns its limits during design, not at tender.
 - QS (D12): every programme slider change reprices elemental cost by PartID groups; futuristic ≠ unaffordable-by-surprise (report cost/m² by system at each gate).
 
-## 4. Presentation standard (fixes "terrible PR")
+## 4. Drive, access & circulation — first-class, designed first (added after critique: the redo had no drive at all)
+A futuristic hub that cars, bodas, trucks and tankers cannot enter, circulate and leave is a sculpture, not a building. Access is a G1 driver equal to form:
+- **Entries/exits:** separate entry and exit (min 2 access points on the far frontage for fuel/energy hubs — Physical Planning (Fuel Stations) Regs 2022 SI 31/2022: accesses ≥200 m from junction centre where right turn required, corner kept access-free; UNRA no-objection). Every vehicle programme (tyre alignment drive-through bays, service bays, car wash, tanker offload, fire appliance) gets a drawn, swept-path-tested route — not an arrow on a diagram.
+- **One-way loop:** entry → canopy/islands or workshop bays → exit, with pedestrian routes separated by kerbs/islands (raised kerbs ≥400 mm except at driveway crossings), shade for boda/bicycle parking, accessible bays at the door.
+- **Tankers & trucks:** delivery route clear of customers (separate rear/service access where possible), turning templates checked at LOD200, canopy clearance ≥5.5 m, island spacing ≥7.5 m rows / islands 1.0–1.5 m wide, pumps ≥5.5 m from building openings (best-practice + US EAS 977 engineering at LOD200+).
+- **Ground plane is architecture:** forecourt surfacing, drainage falls to oil–water separator, bollards, signage/pylon sightlines from the road — modelled layers (roads/forecourt/parking) with the same PartID discipline as the building. The canonical pilot is Stabex Hub 100×100 (`docs/stabex-energy-hub-100x100/`): 02_ROADS / 03_FORECOURT / 06_PARKING layers, wave canopy 40×20 m, LOD100 verified, LOD200 swept-paths next.
+- **Servicing drive ≠ customer drive:** waste, LPG cage, genset, water tanks and workshop stores served without crossing pedestrian desire lines.
+
+## 5. Presentation standard (fixes "terrible PR")
 - Every concept issue ships: hero visual + section-perspective showing stack/services, panelisation diagram, programme stack diagram, drive-test log — not just renders.
 - Repo/PR presentation: concept image at top of README, design-ambition section before process, testing gaps stated proudly (quality signal, not weakness).
 - Renders are communication, never verification: numeric read-backs rule (Elgon precedent).

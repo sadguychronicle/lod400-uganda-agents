@@ -35,10 +35,17 @@ that cannot be built.
 Programmes stack real life: basement parking/EV/plant · ground-floor tyre
 alignment & auto workshop, barber, salon, café, clinic, retail · L1 gym,
 co-working, childcare, food court · residences above · roof gardens, solar,
-rainwater and integrated art. Servicing, fire compartmentation and acoustics
-are designed in from the first massing — see
+rainwater and integrated art. **Drive/access is designed first**: separate
+entry/exit, one-way circulation, tanker/service routes kept clear of customers,
+swept paths for car/boda/truck/tanker. Servicing, fire compartmentation and
+acoustics are designed in from the first massing — see
 `docs/foundation/design-excellence-mixeduse.md` and
 `templates/amenity-mix.csv` / `programme-stack.csv`.
+
+**Canonical pilot: Stabex Energy Hub 100×100** (Uganda fuel/energy hub with wave
+canopy, forecourt loop, service bays, LPG, SI 31/2022 fuel-station compliance) —
+`docs/pilot-stabex-hub.md`. The official GH–Tekla example definition was also
+walked node-by-node (377 nodes) via MCP4Rhino: `docs/tekla-example-walkthrough.md`.
 
 ## Quick start
 ```bash
