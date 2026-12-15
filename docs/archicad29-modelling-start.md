@@ -29,3 +29,12 @@ Until walls exist: slabs+columns+zones are the LOD200↔300 architectural skelet
 ## MCP note (new-MCP sprawl, controlled)
 Existing bridges already cover this stack — no new MCP created here: Tapir HTTP JSON (direct), local tapir_mcp_server.py (12 read/QA tools, port 19723, for MCP clients), MCP4Rhino (Rhino 8). Reuse before creating.
 VS Code use: script opened in editor via vscode-pipe; re-runs from VS Code terminal (`python <script>`) — WARNING: script is create-only, re-running duplicates slabs/columns/zones. Guard by GetAllElements count check before re-run.
+
+## Addendum 2026-12-15 — views/dimensions (no extra extension needed; Tapir already provides them)
+User screenshots showed Fly-zoom 3D (columns as red ticks) and plan at 14% — view framing, not broken elements. Tapir view/dimension commands (verified live):
+- `FitInWindow` → success (frames all elements in active window)
+- `Get3DBoundingBoxes` (official API.Get3DBoundingBoxes works): column = x17.85–18.15, y37.95–38.25, **z0–2.8 m** (300×300 mm, height to next story). Stories: GF level 0, L1 level 3 m, L2 level 6 m (template defaults) — so canopy columns at 2.8 m are story-defaults; set height via SetDetailsOfElements when modelling canopy properly (6 m).
+- `GetDetailsOfElements` (Tapir namespace; official API.* name NOT found): column CRE-001 origin(18,38.1) height2.8; slab SLA-001 thickness0.3 level0 polygon as created.
+- `GetElementPreviewImage` {elementId, imageType:"3D", width, height} → base64 PNG saved: research/archicad29-preview-slab.png (orange slab render ✓), archicad29-preview-column.png (grey 300 mm column ✓). Use per-element previews for dimension/review instead of hunting extensions — this is the "all dimension view" toolkit already installed.
+- Zones at plan zoom need stamp visibility (layer/zoom), elements verified by GUID/details regardless.
+Screenshot of VS Code with script open: research/archicad29-desktop-after-fit.png.
