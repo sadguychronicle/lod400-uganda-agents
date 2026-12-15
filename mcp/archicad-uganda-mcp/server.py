@@ -74,6 +74,7 @@ TOOLS = [
     {"name": "create_columns", "description": "Create columns at [[x,y,z],...] points (confirm=true required). Defaults from template; set profile/height afterwards via GUI or SetDetails.", "inputSchema": {"type": "object", "properties": {"points": {"type": "array", "items": {"type": "array", "items": {"type": "number"}}}, "confirm": {"type": "boolean"}}, "required": ["points", "confirm"]}},
     {"name": "create_zones", "description": "Create zones [{name,number,polygon:[[x,y],...]}] (confirm=true required).", "inputSchema": {"type": "object", "properties": {"zones": {"type": "array", "items": {"type": "object", "properties": {"name": {"type": "string"}, "number": {"type": "string"}, "polygon": {"type": "array", "items": {"type": "array", "items": {"type": "number"}}}}}}, "confirm": {"type": "boolean"}}, "required": ["zones", "confirm"]}},
     {"name": "create_polylines", "description": "Create 2D polylines from point lists (confirm=true required).", "inputSchema": {"type": "object", "properties": {"polylines": {"type": "array", "items": {"type": "array", "items": {"type": "array", "items": {"type": "number"}}}}, "confirm": {"type": "boolean"}}, "required": ["polylines", "confirm"]}},
+    {"name": "create_walls", "description": "Create straight walls [{beg:[x,y],end:[x,y],thickness?,height?}] (confirm=true required). Requires Uganda native add-on build (CreateWalls command); fails cleanly on stock Tapir.", "inputSchema": {"type": "object", "properties": {"walls": {"type": "array", "items": {"type": "object", "properties": {"beg": {"type": "array", "items": {"type": "number"}}, "end": {"type": "array", "items": {"type": "number"}}, "thickness": {"type": "number"}, "height": {"type": "number"}}}}, "confirm": {"type": "boolean"}}, "required": ["walls", "confirm"]}},
 ]
 
 def execute_tool(name, args):
@@ -112,7 +113,7 @@ def execute_tool(name, args):
         with open(args["output_path"], "wb") as f:
             f.write(base64.b64decode(img))
         return "Saved preview PNG -> %s (%d b64 chars)" % (args["output_path"], len(img))
-    if name in ("create_slabs", "create_columns", "create_zones", "create_polylines"):
+    if name in ("create_slabs", "create_columns", "create_zones", "create_polylines", "create_walls"):
         if not need_confirm(args):
             return "REFUSED: %s is a write tool — pass confirm=true explicitly." % name
         if name == "create_slabs":
@@ -128,6 +129,15 @@ def execute_tool(name, args):
         if name == "create_polylines":
             data = [{"floorInd": 0, "coordinates": pts2d(p)} for p in args.get("polylines", [])]
             return json.dumps(tapir("CreatePolylines", {"polylinesData": data}), indent=1)[:2500]
+        if name == "create_walls":
+            data = []
+            for wl in args.get("walls", []):
+                item = {"begCoordinate": {"x": float(wl["beg"][0]), "y": float(wl["beg"][1])},
+                        "endCoordinate": {"x": float(wl["end"][0]), "y": float(wl["end"][1])}}
+                if "thickness" in wl: item["thickness"] = float(wl["thickness"])
+                if "height" in wl: item["height"] = float(wl["height"])
+                data.append(item)
+            return json.dumps(tapir("CreateWalls", {"wallsData": data}), indent=1)[:2500]
     return "Unknown tool: %s" % name
 
 def send_official(command, parameters=None):
